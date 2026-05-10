@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Altre moto</title>
+
+<style>
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#f4f4f4;
+ color:#222;
+}
+header{
+ background:#111;
+ color:white;
+ text-align:center;
+ padding:30px;
+}
+nav{
+ background:#c00000;
+ text-align:center;
+ padding:15px;
+}
+nav a{
+ color:white;
+ text-decoration:none;
+ margin:10px;
+ font-weight:bold;
+ font-size:18px;
+}
+nav a:hover{
+ color:#ffd000;
+}
+.container{
+ width:85%;
+ margin:auto;
+ padding:25px 0;
+}
+.hero{
+ width:100%;
+ border-radius:18px;
+ box-shadow:0 8px 20px rgba(0,0,0,.3);
+}
+.card{
+ background:white;
+ padding:20px;
+ margin-top:25px;
+ border-radius:16px;
+ box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+.layout-laterale{
+ display:flex;
+ gap:28px;
+ align-items:center;
+ background:white;
+ padding:22px;
+ margin-top:25px;
+ border-radius:18px;
+ box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+.layout-laterale img.foto-laterale{
+ width:48%;
+ border-radius:18px;
+ box-shadow:0 8px 20px rgba(0,0,0,.3);
+}
+.layout-laterale .testo-laterale{
+ width:52%;
+}
+.layout-laterale.invertito{
+ flex-direction:row-reverse;
+}
+.clipart{
+ width:70px;
+ height:70px;
+ float:right;
+ margin:0 0 10px 18px;
+}
+.clipart-sinistra{
+ width:70px;
+ height:70px;
+ float:left;
+ margin:0 18px 10px 0;
+}
+.clipart-centro{
+ display:block;
+ width:78px;
+ height:78px;
+ margin:0 auto 12px;
+}
+h2{
+ color:#a00000;
+}
+p{
+ font-size:19px;
+ line-height:1.7;
+}
+table{
+ width:100%;
+ border-collapse:collapse;
+ margin-top:20px;
+ background:white;
+}
+th,td{
+ border:1px solid #ddd;
+ padding:12px;
+}
+th{
+ background:#111;
+ color:white;
+}
+footer{
+ background:#111;
+ color:white;
+ text-align:center;
+ padding:18px;
+ margin-top:30px;
+}
+.piccolo{
+ font-size:14px;
+ opacity:.8;
+}
+@media(max-width:800px){
+ .layout-laterale,
+ .layout-laterale.invertito{
+   flex-direction:column;
+ }
+ .layout-laterale img.foto-laterale,
+ .layout-laterale .testo-laterale{
+   width:100%;
+ }
+}
+</style>
+
+</head>
+<body>
+<header>
+<h1>Altre moto</h1>
+</header>
+
+<nav>
+<a href="index.html">MotoGP</a>
+<a href="ducati.html">Ducati</a>
+<a href="bmw.html">BMW</a>
+<a href="altre.html">Altre moto</a>
+</nav>
+
+<div class="container">
+
+<div class="card">
+<img src="immagini/casco.svg" class="clipart-centro" alt="Casco da moto">
+<h2>Altri marchi motociclistici</h2>
+<p>
+Oltre a Ducati e BMW esistono molti altri marchi importanti nel motociclismo sportivo.
+Tra i più conosciuti ci sono Yamaha, Honda, Suzuki, KTM e Aprilia.
+</p>
+
+<p>
+Ogni casa motociclistica ha caratteristiche differenti per design, prestazioni,
+motore e tecnologia. Questo rende il mondo delle moto molto vario e interessante.
+</p>
+</div>
+
+<img src="immagini/collage.png" class="hero" alt="Collage di moto e gara motociclistica">
+
+</div>
+
+<footer>
+<p class="piccolo">Immagini utilizzate a scopo informativo e scolastico. Alcune immagini provengono da archivi fotografici royalty free.</p>
+</footer>
+</body>
+</html>
